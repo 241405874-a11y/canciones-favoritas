@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cartel de Santa</title>
+    <style>
+        body {
+            background-color: #fbe4e4;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: #aa0000;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Cartel de Santa</h1>
+
+    <h2>Galería</h2>
+    <table>
+        <tr>
+            <td><img src="crtls1.jpg"></td>
+            <td><img src="crtls2.jpg"></td>
+            <td><img src="crtls3.jpg"></td>
+            <td><img src="crtls4.jpg"></td>
+            <td><img src="crtls5.jpg"></td>
+        </tr>
+        <tr>
+            <td><img src="crtls6.jpg"></td>
+            <td><img src="crtls7.jpg"></td>
+            <td><img src="crtls8.jpg"></td>
+            <td><img src="crtls9.jpg"></td>
+            <td><img src="cartel de santa.jpg"></td>
+        </tr>
+    </table>
+
+    <h2>Canciones</h2>
+    <table>
+        <tr>
+            <th>TÍTULO</th>
+            <th>LETRA</th>
+        </tr>
+        <tr>
+            <td>Si te vienen a contar</td>
+            <td>Mejor diles que no estoy...</td>
+        </tr>
+        <tr>
+            <td>Blah Blah Blah</td>
+            <td>La calle me enseñó a sobrevivir...</td>
+        </tr>
+        <tr>
+            <td>Los Mensajes del Whatsapp</td>
+            <td>Las palabras duelen más que balas...</td>
+        </tr>
+        <tr>
+            <td>Leve</td>
+            <td>Todo relax, que la vida es leve...</td>
+        </tr>
+        <tr>
+            <td>Éxtasis</td>
+            <td>La música me eleva al máximo...</td>
+        </tr>
+    </table>
+
+    <p><a href="index.html">⬅ Regresar al menú</a></p>
+</body>
+
+</html>
